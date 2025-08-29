@@ -1,0 +1,4 @@
+module CSTBIMAGE [system] {
+    header "stb_image.h"
+    export *
+}
